@@ -1,0 +1,12 @@
+# Binaries
+/go-socks5
+*.test
+
+# Local env/secrets
+.env
+.env.*
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
